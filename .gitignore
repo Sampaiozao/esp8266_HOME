@@ -1,0 +1,12 @@
+# Local credentials (never commit real Wi-Fi, SinricPro keys, or RF codes)
+secrets.h
+**/secrets.h
+
+# Build / IDE artifacts
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+.DS_Store
+Thumbs.db
